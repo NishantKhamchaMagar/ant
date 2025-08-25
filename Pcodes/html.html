@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Tags Demonstration</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        table {
+            width: 80%;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+        table, th, td {
+            border: 1px solid black;
+            padding: 8px;
+        }
+        .highlight {
+            color: blue;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div><h1>HTML Tags Demonstration</h1><p>This page showcases the use of common HTML tags and their attributes in a simple example.
+          This sentence is followed by a line break.<br>Here is the new line after the break.</p></div>
+    <h2>Ordered List Example</h2>
+    <ol type="A" start="2"><li>First Item</li><li>Second Item</li></ol>
+    <h2>Unordered List Example</h2>
+    <ul><li>Apple</li><li>Banana</li></ul>
+    <h2>Image and Link Example</h2>
+    <p><a href="https://www.example.com" target="_blank" title="Go to Example">
+            <img src="RM.jpg" alt="Placeholder Image"></a></p>
+    <h2>Table Example</h2>
+    <table>
+        <tr><th>Name</th><th>Role</th></tr>
+        <tr><td>John Doe</td><td>Developer</td></tr>
+        <tr><td>Jane Smith</td><td>Designer</td></tr>
+    </table>
+    <h2>Form Example</h2>
+    <form action="submit.php" method="post">
+        <label for="username">Name:</label>
+        <input type="text" id="username" name="username" placeholder="Enter your name" required><br><br>
+        <label for="color">Choose a color:</label>
+        <select id="color" name="color">
+            <option value="red">Red</option>
+            <option value="green" selected>Green</option>
+            <option value="blue">Blue</option>
+        </select><br><br>
+        <label>
+            <input type="checkbox" name="subscribe"> Subscribe to newsletter
+        </label><br><br>
+        <button type="submit">Submit</button>
+    </form>
+    <h2>Span and Center Example</h2>
+    <center><p>This text is <span class="highlight">centered</span> on the page.</p></center>
+    <h2>JavaScript Example</h2>
+    <button onclick="changeText()">Click Me</button>
+    <p id="demoText">This text will change when you click the button.</p>
+    <script>
+        function changeText() {document.getElementById("demoText").innerText = "You clicked the button!";}
+    </script>
+</body>
+</html>
